@@ -1,0 +1,6 @@
+@SanflixApi_HostAddress = http://localhost:5254
+
+GET {{SanflixApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
